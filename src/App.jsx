@@ -2,6 +2,8 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Home from './pages/Home';
 import About from './components/About';
 import Login from './components/Login';
+import UserProfile from './pages/UserProfile';
+import ErrorPage from './components/ErrorPage';
 
 const App = () => {
     return (
@@ -10,6 +12,8 @@ const App = () => {
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
         <Route path="/login" element={<Login />} />
+        <Route path="/profile/:id" element={<UserProfile />} />
+        <Route path="*" element={<ErrorPage />} />
        </Routes>
        </BrowserRouter>
     )

@@ -6,9 +6,9 @@ function About() {
         <header>
             <NavBar />
         </header>
-        <Main>
-            <h1>This is my about component.</h1>
-        </Main>
+        <main>
+            <h1>This is my about component!</h1>
+        </main>
        </>
     )
 }

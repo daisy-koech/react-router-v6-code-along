@@ -9,7 +9,7 @@ function Login() {
         <main>
             <h1>Login</h1>
             <form>
-                <label htmlFor="username">Username: <input type="text" name='username' placeholder="Username" /></label>
+                <label htmlFor="username">Username: <input type="text" name='username' placeholder="Enter your username" /></label>
                 <button type="submit">Submit</button>
             </form>
         </main>
