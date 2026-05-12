@@ -1,8 +1,10 @@
+import NavBar from "../components/NavBar";
+
 function Login() {
     return(
         <>
         <header>
-            {/* NavBar */}
+            <NavBar />
         </header>
         <main>
             <h1>Login</h1>
